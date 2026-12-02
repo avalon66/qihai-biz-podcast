@@ -15,6 +15,11 @@
       <itunes:email>ql654360884@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://avalon66.github.io/qihai-biz-podcast/cover.jpg" />
+    <image>
+      <url>https://avalon66.github.io/qihai-biz-podcast/cover.jpg</url>
+      <title>七海说商业故事播客</title>
+      <link>https://www.xiaoyuzhoufm.com/</link>
+    </image>
     <itunes:category text="Business" />
     <item>
       <title>第10期｜诺基亚：敢卖掉旧生意才活下来</title>
