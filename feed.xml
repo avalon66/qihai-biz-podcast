@@ -22,19 +22,18 @@
     </image>
     <itunes:category text="Business" />
     <item>
-      <title>第10期｜诺基亚：敢卖掉旧生意才活下来</title>
-      <description>诺基亚能活过来，不是因为它看清了智能手机的未来，而是因为它敢在手机业务已经输定的时候亲手把它卖掉。
-2007年，诺基亚手机占全球市场40%；五年后市值跌了96%，2012年上半年运营亏损超20亿美元。2013年9月，它以72亿美元把手机业务卖给微软；2015年以166亿美元收购阿尔卡特朗讯、30亿美元卖掉地图业务。到2017年7月，市值比2012年7月低点涨超500%。
-转型先看账本：第一，旧业务还烧得起吗？Windows Phone救不回来，继续留着手机就是烧钱，卖掉才能止血。第二，新核心能接上收钱吗？网络设备已有运营商客户，专利授权收“过路费”：2016年收入占比不到5%，却贡献22%的营业利润，给转型续命。第三，董事会肯给时间换血吗？到2017年初，员工更替99%、董事会更替80%。
-慢变量是旧业务的账本。转型能否成功，要看新业务能否在旧业务断气前接上现金。个人也别只问“看没看见未来”，还要问：砍掉最亏钱的事，腾出的时间能马上换钱吗？验证日：2027年12月31日。
-主持：Aming、Xiaoyu。声音为AI合成。
-来源：BCG《Major Mobile Phone Player Reprogramming for Growth》（2017-11-13）。</description>
-      <pubDate>Wed, 02 Dec 2026 18:10:00 +0800</pubDate>
-      <enclosure url="https://avalon66.github.io/qihai-biz-podcast/audio/biz-10-2026-12-02-换血.mp3" length="4904037" type="audio/mpeg" />
-      <guid isPermaLink="true">https://avalon66.github.io/qihai-biz-podcast/audio/biz-10-2026-12-02-换血.mp3</guid>
-      <itunes:duration>09:31</itunes:duration>
+      <title>第11期｜可口可乐：定价跟着售价走</title>
+      <description>可口可乐能一直赚钱，靠的不是卖饮料，而是 1899 年定下的分工：自己只卖浓缩液、让装瓶商干重活，浓缩液定价跟着装瓶商的售价走，销量涨、售价涨，它都分一杯羹。
+1899 年，查塔努加的两名律师花 1 美元买下装瓶权，糖浆按固定价格供应，没有到期日；一杯可乐 5 美分，从 1886 年卖到 1959 年，73 年没涨价。固定价让公司分不到涨价的钱，只能靠多卖；今天的 incidence pricing 按装瓶商每箱净收入的一定比例定价，装瓶商卖得贵、卖得多，公司跟着多收。
+分工看三笔账：每箱浓缩液约收 0.98 美元，同一箱做成成品约收 3.88 美元；装瓶占收入比从 2015 年的 52% 降到 2025 年的 12%；自有装瓶营业利润率 7.4%，公司整体可比营业利润率 31.2%。
+慢变量是分工：百年前定下“你干重活、我收配方钱”，后来不断把重活往外推。判断一家公司能不能一直赚钱，要看它收钱的那部分是不是越来越轻、越来越不依赖重资产。验证日：2027 年 12 月 31 日。
+主持：Aming、Xiaoyu。声音为 AI 合成。</description>
+      <pubDate>Thu, 03 Dec 2026 18:10:00 +0800</pubDate>
+      <enclosure url="https://avalon66.github.io/qihai-biz-podcast/audio/biz-11-2026-12-03-跟售价走的定价.mp3" length="5219901" type="audio/mpeg" />
+      <guid isPermaLink="true">https://avalon66.github.io/qihai-biz-podcast/audio/biz-11-2026-12-03-跟售价走的定价.mp3</guid>
+      <itunes:duration>10:06</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:episode>10</itunes:episode>
+      <itunes:episode>11</itunes:episode>
     </item>
   </channel>
 </rss>
