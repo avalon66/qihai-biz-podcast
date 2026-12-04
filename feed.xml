@@ -22,18 +22,18 @@
     </image>
     <itunes:category text="Business" />
     <item>
-      <title>第11期｜可口可乐：定价跟着售价走</title>
-      <description>可口可乐能一直赚钱，靠的不是卖饮料，而是 1899 年定下的分工：自己只卖浓缩液、让装瓶商干重活，浓缩液定价跟着装瓶商的售价走，销量涨、售价涨，它都分一杯羹。
-1899 年，查塔努加的两名律师花 1 美元买下装瓶权，糖浆按固定价格供应，没有到期日；一杯可乐 5 美分，从 1886 年卖到 1959 年，73 年没涨价。固定价让公司分不到涨价的钱，只能靠多卖；今天的 incidence pricing 按装瓶商每箱净收入的一定比例定价，装瓶商卖得贵、卖得多，公司跟着多收。
-分工看三笔账：每箱浓缩液约收 0.98 美元，同一箱做成成品约收 3.88 美元；装瓶占收入比从 2015 年的 52% 降到 2025 年的 12%；自有装瓶营业利润率 7.4%，公司整体可比营业利润率 31.2%。
-慢变量是分工：百年前定下“你干重活、我收配方钱”，后来不断把重活往外推。判断一家公司能不能一直赚钱，要看它收钱的那部分是不是越来越轻、越来越不依赖重资产。验证日：2027 年 12 月 31 日。
+      <title>第12期｜贵州茅台：批价就是护城河的水位线</title>
+      <description>茅台能不能一直赚钱，不看它提不提价，看批价能不能守住、直销能不能接住经销让出的量：只要散飞批价守住 2200 元以上、直销占比守住 50% 以上，毛利率就能守住 90% 以上、利润能回到正增长；批价一旦跌破 2000 元且直销占比回落到 45% 以下，价格体系就在失守。
+批价是经销商之间、经销商和终端之间真实买卖的价，出厂价公司定、指导价公司建议，只有批价是市场说了算。2023 年 11 月，飞天出厂价从 969 元涨到约 1169 元，指导价 1499 元不动；散飞批价却从 2023 年底约 2715 元跌到 2024 年 9 月约 2250 元。2024 年茅台首次削减投放量稳价，是 2014 年以来第一次；2025 年四季度经销收入同比下降 58.19%，直销收入同比增长 26.62%，全年直销占比第一次超过经销，毛利率仍有 91.18%。
+分工看三笔账：散飞批价一瓶少了 465 元，够买两瓶 218 元的王子酒；出厂价每瓶多收约 200 元，差不多是一瓶王子酒的钱；直销毛利率 95.33%，比批发代理的 89.42% 高约 6 个点，每卖 100 块多留约 6 块。
+慢变量是三层价格的水位：批价守住 2200 元以上，渠道就有钱赚、就愿意囤货；批价一旦跌破 2000 元，渠道利润池干了，直销再能干也接不住全部的量。验证日：2027 年 12 月 31 日。
 主持：Aming、Xiaoyu。声音为 AI 合成。</description>
-      <pubDate>Thu, 03 Dec 2026 18:10:00 +0800</pubDate>
-      <enclosure url="https://avalon66.github.io/qihai-biz-podcast/audio/biz-11-2026-12-03-跟售价走的定价.mp3" length="5219901" type="audio/mpeg" />
-      <guid isPermaLink="true">https://avalon66.github.io/qihai-biz-podcast/audio/biz-11-2026-12-03-跟售价走的定价.mp3</guid>
-      <itunes:duration>10:06</itunes:duration>
+      <pubDate>Fri, 04 Dec 2026 18:10:00 +0800</pubDate>
+      <enclosure url="https://avalon66.github.io/qihai-biz-podcast/audio/biz-12-2026-12-04-批价.mp3" length="5306949" type="audio/mpeg" />
+      <guid isPermaLink="true">https://avalon66.github.io/qihai-biz-podcast/audio/biz-12-2026-12-04-批价.mp3</guid>
+      <itunes:duration>10:15</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:episode>11</itunes:episode>
+      <itunes:episode>12</itunes:episode>
     </item>
   </channel>
 </rss>
