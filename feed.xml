@@ -22,18 +22,18 @@
     </image>
     <itunes:category text="Business" />
     <item>
-      <title>第13期｜麦当劳：赚钱靠的不是卖汉堡，而是收租</title>
-      <description>麦当劳能不能一直赚钱，不看它卖多少汉堡，看加盟商的销售额能不能撑住租金：只要加盟店收入里租金占比守住 60% 以上、加盟店利润率守住 80% 以上、全球加盟比例守住 90% 以上，它就能一直靠收租赚钱；租金占比一旦跌破 55%、或加盟店利润率跌破 75%，说明收租这台机器在失灵。
-收租是站在加盟商和地皮之间收钱：麦当劳先租下或买下地皮，再转租给加盟商，租金是最低租金加随销售额浮动的部分，菜单涨价、销售额增加，浮动租金就跟涨；地皮既能收租，又能拿去抵押贷款开新店。但加盟商必须先赚到钱，2020 年公司就递延了约 10 亿美元租金和使用费。
-分工看三笔账：加盟店每交 100 块，约 64 块是租金、约 36 块是品牌使用费，租金那笔差不多是使用费的两倍；加盟店每收 100 块剩 84 块，自营店每收 100 块只剩 14 块；2020 年递延约 10 亿美元，相当于当年加盟店交的钱里每 16 块就有约 1 块被推迟收。
-慢变量是收租的底盘：租金占加盟店收入比守住 60% 以上、加盟店利润率守住 80% 以上、全球加盟比例守住 90% 以上，收租这台机器就能一直转；租金占比跌破 55%，或加盟店利润率跌破 75%，就要改判。验证日：2027 年 12 月 31 日。
+      <title>第14期｜喜诗糖果：糖卖得慢，钱赚得多</title>
+      <description>喜诗糖果能一直赚钱，靠的不是多卖糖，而是每年对老客户涨一点价、且几乎不用把利润投回去：只要每年提价幅度能跟上甚至超过通胀、老客户不流失，它就能年复一年甩出多余现金；销量涨不涨，反而不重要。
+定价权是买的人不吃、吃的人不买：送礼的人在乎体面，不在乎一盒糖贵了几块钱，所以小幅涨价赶不走老客户。
+分工看三笔账：1972 年投 1 块钱，到 2007 年光利润就拿回 54 块；一盒 100 块钱的糖，按通胀该涨 4 块 7，喜诗涨 5 块 5，一年只多涨 8 毛，但年年多涨这一点，35 年利滚利，税前利润翻了两番还多；每赚 100 块，只用往回投 2 块 4，剩下 97 块 6 能拿走。
+慢变量是定价权的底盘：每年提价跟上甚至超过通胀、老客户不流失、利润不用大笔投回去，钱就能年复一年甩出来；连续两年提价跑输通胀，或出现大额新增资本开支、利润大幅下滑，就要改判。验证日：2027 年 12 月 31 日。
 主持：Aming、Xiaoyu。声音为 AI 合成。</description>
-      <pubDate>Sat, 05 Dec 2026 18:10:00 +0800</pubDate>
-      <enclosure url="https://avalon66.github.io/qihai-biz-podcast/audio/biz-13-2026-12-05-收租.mp3" length="4421397" type="audio/mpeg" />
-      <guid isPermaLink="true">https://avalon66.github.io/qihai-biz-podcast/audio/biz-13-2026-12-05-收租.mp3</guid>
-      <itunes:duration>08:35</itunes:duration>
+      <pubDate>Sun, 06 Dec 2026 18:10:00 +0800</pubDate>
+      <enclosure url="https://avalon66.github.io/qihai-biz-podcast/audio/biz-14-2026-12-06-定价权.mp3" length="4681989" type="audio/mpeg" />
+      <guid isPermaLink="true">https://avalon66.github.io/qihai-biz-podcast/audio/biz-14-2026-12-06-定价权.mp3</guid>
+      <itunes:duration>09:03</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:episode>13</itunes:episode>
+      <itunes:episode>14</itunes:episode>
     </item>
   </channel>
 </rss>
