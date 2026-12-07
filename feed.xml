@@ -22,18 +22,18 @@
     </image>
     <itunes:category text="Business" />
     <item>
-      <title>第14期｜喜诗糖果：糖卖得慢，钱赚得多</title>
-      <description>喜诗糖果能一直赚钱，靠的不是多卖糖，而是每年对老客户涨一点价、且几乎不用把利润投回去：只要每年提价幅度能跟上甚至超过通胀、老客户不流失，它就能年复一年甩出多余现金；销量涨不涨，反而不重要。
-定价权是买的人不吃、吃的人不买：送礼的人在乎体面，不在乎一盒糖贵了几块钱，所以小幅涨价赶不走老客户。
-分工看三笔账：1972 年投 1 块钱，到 2007 年光利润就拿回 54 块；一盒 100 块钱的糖，按通胀该涨 4 块 7，喜诗涨 5 块 5，一年只多涨 8 毛，但年年多涨这一点，35 年利滚利，税前利润翻了两番还多；每赚 100 块，只用往回投 2 块 4，剩下 97 块 6 能拿走。
-慢变量是定价权的底盘：每年提价跟上甚至超过通胀、老客户不流失、利润不用大笔投回去，钱就能年复一年甩出来；连续两年提价跑输通胀，或出现大额新增资本开支、利润大幅下滑，就要改判。验证日：2027 年 12 月 31 日。
+      <title>第15期｜降价要多卖多少</title>
+      <description>宜家能一直赚钱，靠的不是卖贵，而是把家具行业最贵的两步（运输和组装）挪出了自己的账：平板包装让运输成本大降，顾客自取自装让组装成本归零，省下的钱变成低价，低价换来客流和规模，规模再压低采购价；只要顾客还愿意为低价自己动手、特许经营费 3% 的结构不变，这台机器就能一直转。
+降价要多卖多少，是一道算术题：降 5% 要多卖约 14%，降 10% 要多卖约 33%，降 20% 要翻倍。
+分三笔账：一把 100 块的椅子，变动成本 60 块，贡献 40 块，降价 5% 到 95 块，贡献剩 35 块，原来卖 100 把赚 4000 块，降价后得卖约 114 把才赚回来；同样椅子降价 10% 到 90 块，贡献剩 30 块，得卖约 133 把，宜家 FY24 客流只涨 4.5%，每 100 个去年进店的人今年多了 4 到 5 个，离 33% 差得远；德国 9 月起约 1500 种商品平均降价 20%，同样椅子降到 80 块，贡献剩 20 块，得卖 200 把才赚回 4000 块。
+慢变量是降价的底气不在多卖，在先省出钱：平板包装让一车多装，顾客自取自装省下组装人工，省下的钱先垫降价的窟窿；零售销售额不低于 440 亿欧元、客流不连续两年下滑、净利润不连续两年下滑，才算论点成立。验证日：2027 年 12 月 31 日。
 主持：Aming、Xiaoyu。声音为 AI 合成。</description>
-      <pubDate>Sun, 06 Dec 2026 18:10:00 +0800</pubDate>
-      <enclosure url="https://avalon66.github.io/qihai-biz-podcast/audio/biz-14-2026-12-06-定价权.mp3" length="4681989" type="audio/mpeg" />
-      <guid isPermaLink="true">https://avalon66.github.io/qihai-biz-podcast/audio/biz-14-2026-12-06-定价权.mp3</guid>
-      <itunes:duration>09:03</itunes:duration>
+      <pubDate>Mon, 07 Dec 2026 18:10:00 +0800</pubDate>
+      <enclosure url="https://avalon66.github.io/qihai-biz-podcast/audio/biz-15-2026-12-07-降价要多卖多少.mp3" length="5036757" type="audio/mpeg" />
+      <guid isPermaLink="true">https://avalon66.github.io/qihai-biz-podcast/audio/biz-15-2026-12-07-降价要多卖多少.mp3</guid>
+      <itunes:duration>09:49</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:episode>14</itunes:episode>
+      <itunes:episode>15</itunes:episode>
     </item>
   </channel>
 </rss>
