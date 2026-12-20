@@ -4,10 +4,10 @@
     <title>七海说商业故事播客</title>
     <link>https://www.xiaoyuzhoufm.com/</link>
     <language>zh-CN</language>
-    <description>阿明和小鱼每天对谈，一个经典商业故事讲清一家公司的商业模式本质和长期启示：乐高、Costco、台积电、Netflix、麦当劳这些公司，钱到底是怎么赚的，护城河在哪里，创业和经营里能借鉴什么。先给一句话结论，再用三条支撑讲透，数字都配换算。声音为 AI 合成（阿明男声、小鱼女声）。</description>
+    <description>阿明和小鱼每周日对谈，一个经典商业故事讲清一家公司的商业模式本质和长期启示：乐高、Costco、台积电、Netflix、麦当劳这些公司，钱到底是怎么赚的，护城河在哪里，创业和经营里能借鉴什么。先给一句话结论，再用三条支撑讲透，数字都配换算。声音为 AI 合成（阿明男声、小鱼女声）。</description>
     <generator>xiaoyuzhou-rss-build-show.py</generator>
     <itunes:author>七海</itunes:author>
-    <itunes:summary>阿明和小鱼每天对谈，一个经典商业故事讲清一家公司的商业模式本质和长期启示：乐高、Costco、台积电、Netflix、麦当劳这些公司，钱到底是怎么赚的，护城河在哪里，创业和经营里能借鉴什么。先给一句话结论，再用三条支撑讲透，数字都配换算。声音为 AI 合成（阿明男声、小鱼女声）。</itunes:summary>
+    <itunes:summary>阿明和小鱼每周日对谈，一个经典商业故事讲清一家公司的商业模式本质和长期启示：乐高、Costco、台积电、Netflix、麦当劳这些公司，钱到底是怎么赚的，护城河在哪里，创业和经营里能借鉴什么。先给一句话结论，再用三条支撑讲透，数字都配换算。声音为 AI 合成（阿明男声、小鱼女声）。</itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <itunes:owner>
@@ -21,6 +21,20 @@
       <link>https://www.xiaoyuzhoufm.com/</link>
     </image>
     <itunes:category text="Business" />
+    <item>
+      <title>第25期｜发行人付费：被打分的人付钱</title>
+      <description>穆迪不借钱、不担坏账，只给借钱的人打分——付钱的还是被打分的人。这一集补讲发行人付费：它卖的不是判断准不准，而是所有人共用同一把尺子。
+支撑有三条：收费口卡在必经之路上，没有评级很多基金按章程不能买，发债方买的是入场券；激励是拧着的，打分的人靠被打分的人吃饭，但让投资者付费会有人白看、没人养分析队伍，冲突只能压不能根除；订阅数据是减震器，发债冷清时经常性收入托底。
+分三笔账：三大机构占美国存续评级约 93%，100 个评级 93 个出自三家；经常性收入占 63%，100 块里 63 块不用等新发债；调整后营业利润率 51.1%，100 块收入留下 51 块营业利润。
+验证日：2027 年 12 月 31 日；2026、2027 两年调整后营业利润率不低于 48%、经常性收入占比不低于 60%、分析业务年度经常性收入正增长，论点成立。利润率跌破 45%、经常性占比跌破 55%，或监管要求拆分、改掉发行人付费，就改判。
+主持：阿明、小鱼。声音为 AI 合成。</description>
+      <pubDate>Sun, 20 Dec 2026 18:10:00 +0800</pubDate>
+      <enclosure url="https://avalon66.github.io/qihai-biz-podcast/audio/biz-25-2026-12-20-发行人付费.mp3" length="2481453" type="audio/mpeg" />
+      <guid isPermaLink="true">https://avalon66.github.io/qihai-biz-podcast/audio/biz-25-2026-12-20-发行人付费.mp3</guid>
+      <itunes:duration>04:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>25</itunes:episode>
+    </item>
     <item>
       <title>第24期｜全生命周期成本：买机器只付了第一笔钱</title>
       <description>利乐不卖牛奶，只卖装牛奶的盒子和灌装线。机器卖一次，盒子卖十年——这一集补讲全生命周期成本：标价只是第一笔钱，总账才是真价格。
